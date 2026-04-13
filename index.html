@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>✨ AI Chat Log Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<div class="animated-bg"></div>
+
+<div class="container">
+    <header>
+        <h1>🤖 AI Chat Log Analyzer</h1>
+        <p>Analyze chat sentiment and extract keywords using NLP</p>
+        <button id="themeToggle">🌙 Toggle Theme</button>
+    </header>
+
+    <!-- Input Section -->
+    <section class="input-section">
+        <textarea id="chatInput" placeholder="Paste your chat log here..."></textarea>
+
+        <div class="controls">
+            <input type="file" id="fileInput" accept=".txt,.csv,.json">
+        </div>
+
+        <div class="buttons">
+            <button id="analyzeBtn" class="glow-btn">Analyze</button>
+            <button id="clearBtn" class="clear">Clear</button>
+            <button id="pdfBtn" class="download">Export PDF</button>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results">
+        <div class="card glass">
+            <h2>📊 Sentiment Analysis</h2>
+            <p id="sentimentResult">Awaiting analysis...</p>
+            <canvas id="sentimentChart"></canvas>
+        </div>
+
+        <div class="card glass">
+            <h2>🔑 Keywords</h2>
+            <ul id="keywordResult"></ul>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>✨ © 2026 AI Chat Log Analyzer | Designed with Creativity</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
